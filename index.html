@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiago</title>
+<meta name="description" content="Tiago makes things with circuits and code.">
+<link rel="canonical" href="https://tiagomiguelsantossilva.github.io/">
+<link rel="icon" href="src/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#faf8f3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tiago">
+<meta property="og:description" content="A planet made of circuits, with a chip for each thing I built.">
+<meta property="og:url" content="https://tiagomiguelsantossilva.github.io/">
+<meta property="og:image" content="https://tiagomiguelsantossilva.github.io/src/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A planet drawn in text characters, covered in circuit lines and chips.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Literata:opsz,wght@7..72,300..500&display=swap">
+<link rel="stylesheet" href="src/site.css">
+</head>
+<body>
+<a class="skip" href="#boat">Skip to the projects</a>
+<header class="bar">
+  <a class="name" href="#top">Tiago</a>
+  <nav aria-label="Main">
+    <a href="#boat">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<canvas id="planet" tabindex="0" role="application" aria-label="A planet drawn in text characters. Its surface is a circuit board, with one chip for each project. Use the arrow keys to turn it and Enter to send a signal."></canvas>
+
+<main>
+  <section class="stop hero" id="top" data-look="home">
+    <div class="words">
+      <h1>I’m Tiago.<br>I make things with circuits and code.</h1>
+      <p class="lead">This planet is a circuit board, and its four big chips are things I made. Drag it to look around, pick a chip to read about it, or press the board and watch a signal run along the lines.</p>
+      <ul class="chips" aria-label="Projects">
+        <li><a href="#boat">Water boat</a></li>
+        <li><a href="#map">H2O Analytics</a></li>
+        <li><a href="#dungeon">The Dungeon</a></li>
+        <li><a href="#dials">Agent dashboard</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="stop" id="boat" data-look="boat">
+    <div class="words">
+      <h2>A boat that tests the water it floats on</h2>
+      <p>It’s remote controlled and built around an Arduino Mega. Every five seconds it measures how cloudy, salty, warm and acidic the water is, and how much oxygen is in it.</p>
+      <p>Each reading gets the time from a small clock on board and goes onto an SD card.</p>
+      <p class="made">Made with C++, an Arduino Mega 2560 and five water sensors.</p>
+    </div>
+  </section>
+
+  <section class="stop" id="map" data-look="map">
+    <div class="words">
+      <h2>A public map of how clean the water is</h2>
+      <p>H2O Analytics collects readings from water sensors. People upload their files, an administrator checks them, and the approved readings appear on a map of rivers and lakes in Portugal.</p>
+      <p class="made">Made with Laravel, MySQL and Leaflet.</p>
+    </div>
+  </section>
+
+  <section class="stop" id="dungeon" data-look="dungeon">
+    <div class="words">
+      <h2>A table for playing D&amp;D with friends</h2>
+      <p>The Dungeon puts the game in a browser. The map stays under fog until someone walks there, the server rolls the dice so nobody can cheat, and everyone sees each move as it happens.</p>
+      <p class="made">Made with Python, FastAPI and MySQL.</p>
+    </div>
+  </section>
+
+  <section class="stop" id="dials" data-look="dials">
+    <div class="words">
+      <h2>A control room for AI helpers</h2>
+      <p>When several AI agents work on my code at once, this shows who is doing what. On screen, every agent is a brass dial, and the jobs travel between them through glass tubes.</p>
+      <p class="made">Made with Rust and SQLite.</p>
+    </div>
+  </section>
+
+  <section class="stop" id="about" data-look="about">
+    <div class="words">
+      <h2>About me</h2>
+      <p>The boat and H2O Analytics began as one school project: the boat takes the readings, and the site puts them on a map.</p>
+      <p>Since then I’ve made a game table for my friends and a control room for the AI agents that help me code. Between them, these projects go from wires and sensors to databases and web pages.</p>
+    </div>
+  </section>
+
+  <section class="stop" id="contact" data-look="far">
+    <div class="words">
+      <h2>Send me a signal</h2>
+      <p>If you’re building something, with wires or without, I’d like to hear about it.</p>
+      <p><a class="signal" href="https://github.com/TiagoMiguelSantosSilva" rel="me">Find me on GitHub</a></p>
+    </div>
+  </section>
+</main>
+
+<script src="src/board.js"></script>
+<script src="src/pictures.js"></script>
+<script src="src/planet.js"></script>
+<script src="src/site.js"></script>
+</body>
+</html>

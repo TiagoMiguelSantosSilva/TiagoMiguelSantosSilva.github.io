@@ -1,0 +1,6 @@
+<!-- Tab icon: one chip from the planet, with its legs and the dot that marks the first pin. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <path d="M10 2v28M16 2v28M22 2v28" stroke="#b9602f" stroke-width="2.4"/>
+  <rect x="4" y="7" width="24" height="18" rx="2" fill="#23233a" stroke="#f1eee6" stroke-width="1.4"/>
+  <circle cx="9" cy="12" r="2" fill="#8df0c4"/>
+</svg>
